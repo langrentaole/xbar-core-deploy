@@ -1,5 +1,5 @@
 {
-  "version": "0.025.48",
+  "version": "0.025.49",
   "images": {
     "core": {
       "repository": "https://github.com/langrentaole/xbar-mirror",
@@ -9,9 +9,9 @@
     },
     "user": {
       "repository": "https://github.com/langrentaole/xbar-mirror-user-web",
-      "revision": "5fd33c68a26475901ed730dbc4cc06c9827a8b8a",
-      "tag": "langrentaole/xbar-user:0.025.48",
-      "image": "langrentaole/xbar-user@sha256:34fbefd6357028cc3b42b89b37befe8b21acf0f109762653aef93fa3ccaf7ce9"
+      "revision": "1157766ae510cc45c614f4eb2aa441ab7509f321",
+      "tag": "langrentaole/xbar-user:0.025.49",
+      "image": "langrentaole/xbar-user@sha256:18972153ddf63d90c1756d3f9e0f80fa57e2986677f84669e5cfd3744712ae6f"
     },
     "claude": {
       "repository": "https://github.com/langrentaole/claude-gateway-xbar",
