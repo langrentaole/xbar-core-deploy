@@ -1,11 +1,11 @@
 {
-  "version": "0.025.52",
+  "version": "0.025.54",
   "images": {
     "core": {
       "repository": "https://github.com/langrentaole/xbar-mirror",
-      "revision": "656263148cfe2ca72d069f2dd0c010d5a47e1547",
-      "tag": "langrentaole/xbar-core:0.025.52",
-      "image": "langrentaole/xbar-core@sha256:3793ef389873035b9829da3e3456a4da05517e969c5dc531e96d43ad6b800d55"
+      "revision": "6cd5a2a474655f0d2f75a1af4d2cba6f5c67aa2f",
+      "tag": "langrentaole/xbar-core:0.025.54",
+      "image": "langrentaole/xbar-core@sha256:88f751343f24d2250fee6c12abeb52289aca5b366612c4054c0503530239da9c"
     },
     "user": {
       "repository": "https://github.com/langrentaole/xbar-mirror-user-web",
@@ -21,9 +21,9 @@
     },
     "gemini": {
       "repository": "https://github.com/langrentaole/xbar-gemini-gateway",
-      "revision": "01a5bee41cc6d48cc8996958912e25906a5cfd7b",
-      "tag": "langrentaole/gemini-gateway:0.025.11",
-      "image": "langrentaole/gemini-gateway@sha256:cde7df08a7b94c71ab257ea5fa4a4659b88077337f38573bbdb34102115a8f17"
+      "revision": "db1340f40bc392607cc193dc08cc1f1e3291f8e6",
+      "tag": "langrentaole/gemini-gateway:0.025.12",
+      "image": "langrentaole/gemini-gateway@sha256:1fad69fd3de83437d9806ef59ad4d5b657d43be6073b5d2e647517158768de22"
     },
     "grok": {
       "repository": "https://github.com/langrentaole/xbar-grok-gateway",
