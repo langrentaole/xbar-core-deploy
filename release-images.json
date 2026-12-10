@@ -9,9 +9,9 @@
     },
     "user": {
       "repository": "https://github.com/langrentaole/xbar-mirror-user-web",
-      "revision": "980428a0ae833e4d622fcc713f2e15d3189988b4",
-      "tag": "langrentaole/xbar-user:0.025.50",
-      "image": "langrentaole/xbar-user@sha256:0bcaf38fcd0d3a7b83f52c37c626ae0b1ddbac5857bedda27b63ead88cdc7625"
+      "revision": "ff6371fcd2c804a6914b9a6c26e379801d30b7c2",
+      "tag": "langrentaole/xbar-user:0.025.51",
+      "image": "langrentaole/xbar-user@sha256:21c055368a11677fba49edd9e260f2269ed8ae1d400993ae83e6ab1ea849849c"
     },
     "claude": {
       "repository": "https://github.com/langrentaole/claude-gateway-xbar",
