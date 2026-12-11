@@ -1,11 +1,11 @@
 {
-  "version": "0.025.77",
+  "version": "0.025.78",
   "images": {
     "core": {
       "repository": "https://github.com/langrentaole/xbar-mirror",
-      "revision": "3e31e15004e67b6732f93859775b02e85bc189c5",
-      "tag": "langrentaole/xbar-core:0.025.77",
-      "image": "langrentaole/xbar-core@sha256:544f92bd18a2c2f2514b453a7625d9f8f00748afa5488425985b6afe706177a6"
+      "revision": "946f26aa88f8ce7e182aa07739966e75bebc42fa",
+      "tag": "langrentaole/xbar-core:0.025.78",
+      "image": "langrentaole/xbar-core@sha256:28c5919de6ea53cadb7eee38be720f1fa18db163185044467561dd686c659c48"
     },
     "user": {
       "repository": "https://github.com/langrentaole/xbar-mirror-user-web",
