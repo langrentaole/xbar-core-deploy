@@ -1,17 +1,17 @@
 {
-  "version": "0.025.82",
+  "version": "0.025.83",
   "images": {
     "core": {
       "repository": "https://github.com/langrentaole/xbar-mirror",
-      "revision": "37dacd73ecba33cce80d753b8bb89f9ed037f2de",
-      "tag": "langrentaole/xbar-core:0.025.82",
-      "image": "langrentaole/xbar-core@sha256:0719ac111a1d1dcd0a1f37b9d8c29f9f2fc81325bfe8d281faa322d8abec27df"
+      "revision": "6851338d7c5d5c94e51fa51d135c2131a69d545c",
+      "tag": "langrentaole/xbar-core:0.025.83",
+      "image": "langrentaole/xbar-core@sha256:b803c5305443626dbb660a24e536843416ccc553ea08c5fd6064c66d4ae6037c"
     },
     "user": {
       "repository": "https://github.com/langrentaole/xbar-mirror-user-web",
-      "revision": "bca8556d311652395b42e34ed898eebe30382200",
-      "tag": "langrentaole/xbar-user:0.025.52",
-      "image": "langrentaole/xbar-user@sha256:ec0e14223ee8a41d7da2091b36b2b5f37b17dc99abed2a07cc4c0b881272088c"
+      "revision": "a2e1e104331497952f86bfd7a6fcd5cb5a597758",
+      "tag": "langrentaole/xbar-user:0.025.53",
+      "image": "langrentaole/xbar-user@sha256:9adab7e6383ecd8a1914226b99efac3d4544511d1831626f252bf2c310652a9c"
     },
     "claude": {
       "repository": "https://github.com/langrentaole/claude-gateway-xbar",
