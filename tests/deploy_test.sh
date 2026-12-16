@@ -3,6 +3,13 @@
 set -eu
 ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 RELEASE_IMAGE=$(sed -n 's/^XBAR_CORE_IMAGE=//p' "$ROOT/.env.example")
+# A successful update must pin the same digest as the published Core manifest.
+python3 - "$ROOT/release-images.json" "$RELEASE_IMAGE" <<'CHECK'
+import json, sys
+with open(sys.argv[1]) as manifest:
+    if json.load(manifest)["images"]["core"]["image"] != sys.argv[2]:
+        raise SystemExit("XBAR_CORE_IMAGE is out of sync with release-images.json")
+CHECK
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT HUP INT TERM
 mkdir -p "$TMP/repo/tests" "$TMP/bin"
@@ -88,7 +95,7 @@ cmp -s "$TMP/before.env" "$XBAR_CORE_ENV_FILE" || fail 'failed helper mutated en
 if grep -Eq '^docker .* (up|pull) ' "$MOCK_LOG"; then fail 'helper failure fell back to compose'; fi
 unset MOCK_HELPER_EXIT
 echo 'PASS: helper failure cannot fall through'
-for schema in 128 126 unreadable orphaned-volume; do
+for schema in 128 126 156 999 unreadable orphaned-volume; do
   for action in update install up; do
     setup "$schema"
     if run "$action"; then fail "$schema $action was accepted"; fi
@@ -100,7 +107,7 @@ for schema in 128 126 unreadable orphaned-volume; do
   done
   echo "PASS: $schema refuses before mutation"
 done
-for schema in 129 130 131; do
+for schema in 129 130 131 132 140 149 150 154 155; do
 for action in update install up; do
   setup "$schema"
   run "$action" || { cat "$TMP/output"; fail "$schema routine $action failed"; }
