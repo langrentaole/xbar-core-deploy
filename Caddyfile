@@ -2,7 +2,7 @@
 	email {$ACME_EMAIL}
 }
 
-{$CORE_DOMAIN} {
+{$CORE_DOMAIN} {$AGENT_DOMAINS} {
 	log {
 		output stdout
 		format json

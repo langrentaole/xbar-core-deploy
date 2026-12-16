@@ -160,21 +160,21 @@ class UpgradeTest(unittest.TestCase):
         self.assertEqual(self.docker.events, [])
 
     def test_current_schema_candidate_and_completed_resume(self):
-        self.docker.candidate_schema = 155
+        self.docker.candidate_schema = 157
         self.run_upgrade('--apply')
-        self.assertEqual(json.loads((self.root / 'state/state.json').read_text())['schema'], 155)
+        self.assertEqual(json.loads((self.root / 'state/state.json').read_text())['schema'], 157)
         self.docker.events.clear()
         self.run_upgrade('--apply', '--resume')
         self.assertEqual(self.docker.events, [])
 
     def test_future_schema_candidate_keeps_edge_stopped(self):
-        self.docker.candidate_schema = 156
+        self.docker.candidate_schema = 158
         with self.assertRaisesRegex(RuntimeError, 'supported schema'):
             self.run_upgrade('--apply')
         self.assertNotIn('start:core-edge', self.docker.events)
 
     def test_fresh_post127_schema_with_old_api_is_rejected_without_mutation(self):
-        for version in (128, 129, 130, 131, 154, 155):
+        for version in (128, 129, 130, 131, 154, 155, 156, 157):
             with self.subTest(schema=version):
                 self.docker.version = version
                 with self.assertRaisesRegex(RuntimeError, 'schema 127'):
